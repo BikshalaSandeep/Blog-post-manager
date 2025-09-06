@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/BikshalaSandeep/Blog-post-manager/static/css/main.c0a6851f.css",
+    "main.js": "/BikshalaSandeep/Blog-post-manager/static/js/main.7065bf50.js",
+    "index.html": "/BikshalaSandeep/Blog-post-manager/index.html",
+    "main.c0a6851f.css.map": "/BikshalaSandeep/Blog-post-manager/static/css/main.c0a6851f.css.map",
+    "main.7065bf50.js.map": "/BikshalaSandeep/Blog-post-manager/static/js/main.7065bf50.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c0a6851f.css",
+    "static/js/main.7065bf50.js"
+  ]
+}
