@@ -1,38 +1,117 @@
-.App {
+/* Global styles */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container */
+.container {
+  width: 70%;
+  margin: 30px auto;
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+h1 {
   text-align: center;
+  color: #333;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Form */
+form input,
+form textarea,
+form select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+form button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  margin-top: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+form button:hover {
+  background: #0056b3;
+}
+
+/* Category filter */
+label {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+select {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Post item */
+.post {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  margin: 15px 0;
+  background: #fafafa;
+  transition: box-shadow 0.2s;
+}
+
+.post:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.post h3 {
+  margin-top: 0;
+  color: #222;
+}
+
+.post p {
+  color: #555;
+}
+
+.post small {
+  color: #666;
+  font-style: italic;
+}
+
+/* Buttons inside post */
+.post button {
+  margin-right: 8px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.post button:first-of-type {
+  background: #28a745;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.post button:first-of-type:hover {
+  background: #218838;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.post button:last-of-type {
+  background: #dc3545;
+  color: white;
+}
+
+.post button:last-of-type:hover {
+  background: #c82333;
 }
